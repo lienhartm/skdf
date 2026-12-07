@@ -249,12 +249,19 @@ h6 {
     div.photos>img:nth-child(5),
     div.photos>img:nth-child(6) {
         rotate: 0deg !important;
+        translate: 0px 0px !important;
+    }
+    
+    button {
+      padding: 10px;
     }
     
     h2 {
       margin: 30px !important;
     }
-    
+    .diaporama-commandes {
+      margin-top: 50px !important;
+    }
     img.left,
     img.right {
     float: none;
