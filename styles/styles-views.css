@@ -1,0 +1,195 @@
+/* =========================================
+   NAVIGATION DESKTOP
+========================================= */
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav a {
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+/* =========================================
+   BOUTON HAMBURGER
+========================================= */
+
+/* Bouton hamburger */
+.menu-toggle {
+    display: none;
+    width: 100%;
+    padding: 12px 15px;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #f5f5f5;
+    color: black;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Icône burger */
+.burger-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 25px;
+}
+
+.burger-icon span {
+    display: block;
+    height: 3px;
+    width: 25px;
+    background-color: black;
+    border-radius: 3px;
+}
+
+/* =========================================
+   VERSION TELEPHONE
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        background: white;
+        padding: 10px 0;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+    }
+
+}
+
+html {
+    background-image: url('../media/back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav,
+header,
+main,
+footer,
+h6 {
+    background-color: rgba(255, 255, 255, 0.8);
+    max-width: 1320px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+/* ==================================
+   ADAPTATION TABLETTES ET MOBILES
+   ================================== */
+
+@media screen and (max-width: 768px) {
+
+    html {
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    nav,
+    header,
+    main,
+    footer,
+    h6 {
+        width: calc(100% - 20px);
+        max-width: none;
+        margin: 10px auto;
+        padding: 12px;
+        border-radius: 8px;
+    }
+    
+    main >p {
+      margin: 0px;
+    }
+    
+    img {
+      width: 300px;
+      aspect-ratio: 300/150;
+    }
+    
+    .article > p {
+      display: none;
+    }
+  
+    div.articles {
+      flex-direction: column !important;
+    }
+    
+    div.article {
+      width: 100%;
+    }
+    
+    div.archive {
+      width: 100% !important;
+    }
+    
+    div.archive > img {
+      display: none;
+    }
+    
+    div.archive > p:nth-child(3) {
+      display: none;
+    }
+
+}
+
+/* ==================================
+   PETITS SMARTPHONES
+   ================================== */
+
+@media screen and (max-width: 480px) {
+
+    nav,
+    header,
+    main,
+    footer,
+    h6 {
+        width: calc(100% - 12px);
+        margin: 6px auto;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    footer {
+      flex-direction:column;
+    }
+    
+    footer > .footer {
+      display: none;
+    }
+
+}

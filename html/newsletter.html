@@ -10,7 +10,9 @@
     <title>SCG : Refuge Grand-Ballon Roedelen club ski de fond de Guebwiller</title>
     <link rel="shortcut icon" type="image/x-icon" href="../media/favicon.ico">
     <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/styles-views.css"> <!-- 2 -->
     <script src="../scripts/scripts.js"></script>
+    <script src="../scripts/scripts-menu.js"></script> <!-- 4 -->
     <script src="../scripts/header.js" defer></script>
     <script src="../scripts/nav.js" defer></script>
     <script src="../scripts/footer.js" defer></script>
@@ -52,6 +54,23 @@
     </nav>
 
     <header id="header"></header>
+    
+    <!-- Bouton hamburger -->
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="navigation">
+
+        <span id="currentPageLabel"></span>
+
+        <div class="burger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </button>
 
     <nav class="nav" id="nav"></nav>
 
