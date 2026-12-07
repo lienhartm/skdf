@@ -251,10 +251,28 @@ h6 {
         rotate: 0deg !important;
     }
     
+    h2 {
+      margin: 30px !important;
+    }
+    
+    img.left,
+    img.right {
+    float: none;
+    }
+    
+    div.skdf > img {
+      width: 250px;
+      aspect-ratio: auto 250/125;
+      margin: 0px !important;
+      }
+    
     h4 {
   position: inherit !important;
   }
-
+  
+  div.skdf {
+  margin: 50px !important;
+}
   .diaporama-commandes {
     display: block !important;
       text-align: center;
