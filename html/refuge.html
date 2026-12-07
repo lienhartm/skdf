@@ -95,6 +95,15 @@
             position: relative;
             top: 335px;
         }
+        .diaporama-commandes {
+            display: none;
+        }
+        
+        img#photo {
+        width: 350px;
+        height: 250px;
+        }
+        
     </style>
 </head>
 
@@ -190,18 +199,32 @@
 
         <div class="refuge">
             <h4>Des photos du refuge du Roedelen</h4>
-            <div class="photos">
-                <img src="../media/refugeete.jpg" alt="" width="350" height="250" />
+            <div class="photos" id="diaporamaRefuge">
+                <img src="../media/refugeete.jpg" alt="" id="photo" />
 
-                <img src="../media/refugehiver.jpg" alt="" width="350" height="250" />
+                <img src="../media/refugehiver.jpg" alt="" id="photo" />
 
-                <img src="../media/refugecuisine.jpg" alt="" width="350" height="250" />
+                <img src="../media/refugecuisine.jpg" alt="" id="photo" />
 
-                <img src="../media/refugesejour.jpg" alt="" width="350" height="250" />
+                <img src="../media/refugesejour.jpg" alt="" id="photo" />
 
-                <img src="../media/refugedortoir.jpg" alt="" width="350" height="250" />
+                <img src="../media/refugedortoir.jpg" alt="" id="photo" />
 
-                <img src="../media/refugedortoir2.jpg" alt="" width="350" height="250" />
+                <img src="../media/refugedortoir2.jpg" alt="" id="photo" />
+            </div>
+            <!-- Commandes du diaporama -->
+            <div class="diaporama-commandes">
+
+              <button type="button" id="photoPrecedente" aria-label="Photo précédente">
+              &#10094;
+              </button>
+
+              <span id="photoCompteur">1 / 6</span>
+
+              <button type="button" id="photoSuivante" aria-label="Photo suivante">
+              &#10095;
+              </button>
+
             </div>
         </div>
 

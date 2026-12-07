@@ -224,4 +224,41 @@ h6 {
     div.archive > p:nth-child(3) {
       display: none;
     }
+    
+    div.photos {
+      margin: 0px !important;
+    }
+    
+    img#photo {
+      display: none;
+    }
+    
+    img#photo.active {
+    display: block !important;
+    }
+    
+    img#photo {
+    width: 250px !important;
+    height: 150px !important;
+    }
+    
+    div.photos>img:nth-child(1),
+    div.photos>img:nth-child(2),
+    div.photos>img:nth-child(3),
+    div.photos>img:nth-child(4),
+    div.photos>img:nth-child(5),
+    div.photos>img:nth-child(6) {
+        rotate: 0deg !important;
+    }
+    
+    h4 {
+  position: inherit !important;
+  }
+
+  .diaporama-commandes {
+    display: block !important;
+      text-align: center;
+  }
 }
+
+
