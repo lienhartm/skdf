@@ -131,6 +131,43 @@ h6 {
         border-radius: 8px;
     }
 
+    
+    footer > .footer {
+      display: none;
+    }
+    main >p {
+      margin: 0px;
+    }
+    
+    img {
+      width: 300px;
+      aspect-ratio: 300/150;
+    }
+    
+    .article > p {
+      display: none;
+    }
+  
+    div.articles {
+      flex-direction: column !important;
+    }
+    
+    div.article {
+      width: 100%;
+    }
+    
+    div.archive {
+      width: 100% !important;
+    }
+    
+    div.archive > img {
+      display: none;
+    }
+    
+    div.archive > p:nth-child(3) {
+      display: none;
+    }
+
 }
 
 /* ==================================
