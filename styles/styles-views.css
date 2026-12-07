@@ -130,7 +130,34 @@ h6 {
         padding: 12px;
         border-radius: 8px;
     }
+
+}
+
+/* ==================================
+   PETITS SMARTPHONES
+   ================================== */
+
+@media screen and (max-width: 480px) {
+
+    nav,
+    header,
+    main,
+    footer,
+    h6 {
+        width: calc(100% - 12px);
+        margin: 6px auto;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    }
     
+    footer {
+      flex-direction:column;
+    }
+    
+    footer > .footer {
+      display: none;
+    }
     main >p {
       margin: 0px;
     }
@@ -163,33 +190,4 @@ h6 {
     div.archive > p:nth-child(3) {
       display: none;
     }
-
-}
-
-/* ==================================
-   PETITS SMARTPHONES
-   ================================== */
-
-@media screen and (max-width: 480px) {
-
-    nav,
-    header,
-    main,
-    footer,
-    h6 {
-        width: calc(100% - 12px);
-        margin: 6px auto;
-        padding: 10px;
-        border-radius: 6px;
-        box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
-    }
-    
-    footer {
-      flex-direction:column;
-    }
-    
-    footer > .footer {
-      display: none;
-    }
-
 }
