@@ -130,17 +130,26 @@ h6 {
         padding: 12px;
         border-radius: 8px;
     }
-    
+    article {
+      margin-top: 0px !important;
+      width: 280px;
+      margin: auto;
+    }
     footer > .footer {
       display: none;
     }
     main >p {
       margin: 0px;
     }
+    div.acceuil{
+        width: 100% !important;
+  margin: auto !important;
+    }
     
-    img {
-      width: 300px;
-      aspect-ratio: 300/150;
+    figure > img, img {
+      width: 200px !important;
+      aspect-ratio: 200/100 !important;
+          height: 200px !important;
     }
     
     .article > p {
@@ -153,6 +162,7 @@ h6 {
     
     div.article {
       width: 100%;
+        margin-bottom: 20px;
     }
     
     div.archive {
@@ -206,14 +216,26 @@ h6 {
     }
     img.left,
     img.right {
-    float: none;
+    float: none !important;
     }
     
     div.skdf > img {
-      width: 250px;
+      width: 250px !important;
       aspect-ratio: auto 250/125;
       margin: 0px !important;
       }
+
+      div.histoire > img {
+  margin: 0px !important;
+}
+div.histoire > img {
+  text-align: center;
+}
+
+.article-content > img {
+  float: none !important;
+  width: 350px !important;
+}
     
     h4 {
   position: inherit !important;
