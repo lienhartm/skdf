@@ -54,3 +54,4 @@ Une liste des inscrits ayant accepté de recevoir la newsletter est affichée su
 Le login se fait par le biais d'un formulaire avec un nom d'utilisateur et un mot de passe. Seul un administrateur peut se connecter et ainsi accéder à l'administration.
 
 Les clés étant remis au ski club de guebwiller qui en sera le seul administrateur.
+
