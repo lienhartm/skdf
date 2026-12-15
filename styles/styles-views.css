@@ -248,6 +248,11 @@ div.histoire > img {
     display: block !important;
       text-align: center;
   }
+  
+    #map {
+  width:250px !important;
+  height:200px !important;
+  }
 
 }
 
@@ -367,6 +372,10 @@ div.histoire > img {
   .diaporama-commandes {
     display: block !important;
       text-align: center;
+  }
+  #map {
+  width:250px !important;
+  height:200px !important;
   }
 }
 
